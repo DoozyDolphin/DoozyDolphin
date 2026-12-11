@@ -26,28 +26,6 @@ class Abubakar:
 
 <br>
 
-### changelog
-
-```diff
-@@ 2026 @@
-+ U-Net beats change detection on Sindh, scored against UNOSAT (IoU 0.82 vs 0.72)
-- gave it the before-flood image as well. Pakistan got worse (0.38 → 0.29). kept the result.
-- spent a month of Earth Engine quota in 49 minutes, mapping 2,689 mountain lakes
-+ 35 tests now fail the build if the README lies
-+ editing The Forward Review
-@@ 2024 @@
-+ Maktaba: 100,000+ Urdu texts online
-+ ran Grover's search in Qiskit at the LUMS quantum lab
-@@ 2023 @@
-+ my robotics cohort at NUST won Best Project with an auto-watering plant machine
-@@ 2022 @@
-+ started Voltaire: robotics and CS workshops for kids who don't get them anywhere else
-@@ somewhere in between @@
-+ scored 1600 on the SAT, then taught 100+ students. one of them got 1600 too.
-```
-
-<br>
-
 <p align="center">
   <sub>
     <a href="https://www.linkedin.com/in/syed-m-abubakar-7aa453246/">linkedin</a> ·
